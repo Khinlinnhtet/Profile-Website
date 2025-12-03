@@ -1,0 +1,139 @@
+body {
+        background-color: #f5f6fa; 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+:root {
+  --accent: #128a78;
+  --muted: #6c757d;
+  --dark: #0b0b0b;
+
+}
+
+    header {
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        color: white;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+    .logo-box {
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        color: #fff;
+        width: 45px;
+        height: 45px;
+        border-radius: 6px;
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+        font-size: 1.2rem;
+    }
+
+
+    h3 {
+        border-left: 5px solid #128a78;
+        padding-left: 10px;
+        margin-bottom: 2rem;
+        color: #333;
+    }
+
+
+    .card, .skill-card {
+        background: #ffffffcc; 
+        border-radius: 20px;
+        padding: 20px;
+        transition: all 0.3s ease;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .card:hover, .skill-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+    }
+
+    .skill-icon {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background-color: #f8f9fa; 
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border: 2px solid #dee2e6;
+  }
+
+  .skill-icon img {
+      width: 60%;
+      height: 60%;
+      object-fit: contain;
+  }
+
+
+.framework-card img {
+    width: 80px;                
+    height: 80px;
+    border-radius: 50%;
+    background: #f8f9fa;
+    padding: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    object-fit: contain;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+.framework-card:hover img {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.framework-card h6 {
+    transition: color 0.3s;
+}
+
+.framework-card:hover h6 {
+    color: #128a78; 
+}
+
+
+.framework-card {
+    margin-bottom: 15px;
+}
+
+
+
+    footer {
+        background-color: #343a40;
+        color: white;
+        padding: 30px 0;
+    }
+    footer span {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.95rem;
+    }
+    footer span i {
+        color: #128a78;
+    }
+
+    .container.py-5 {
+        background-color: #f8f9fa;
+        border-radius: 30px;
+        padding: 3rem 2rem;
+        margin-bottom: 3rem;
+    }
+
+    .list-group-item {
+        background: #ffffffcc;
+        border-radius: 15px;
+        margin-bottom: 10px;
+        border: none;
+        padding: 15px 20px;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .list-group-item:hover {
+        background: #ffffff;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
